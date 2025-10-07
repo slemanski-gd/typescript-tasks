@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc app.ts",
+    "start": "npm run build && node app.js"
+  }
+}
